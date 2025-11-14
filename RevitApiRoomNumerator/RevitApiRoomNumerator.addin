@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Command">
+		<Assembly>"C:\Users\alex206\Desktop\RevitAPI\RevitApiRoomNumerator\RevitApiRoomNumerator.dll"</Assembly>		
+		<AddInId>636E3850-2EC8-4BDD-9805-616A4B1C672B</AddInId>		
+		<FullClassName>RevitApiRoomNumerator.Main</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<Text>Нумератор помещений</Text>
+	</AddIn>
+</RevitAddIns>
